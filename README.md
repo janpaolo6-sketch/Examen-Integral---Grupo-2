@@ -7,7 +7,7 @@
 | Integrante | Rol / Actividad asignada |
 | :--- | :--- |
 | **Jan Paolo Arellano Bailon** | Actividad 1 y 8|
-| **[Integrante 2]** | Actividad 2 y 3 (Estructuras lineales estáticas y dinámicas) |
+| **ALAN LEIBNIZ LLALLIHUAMAN CALDERON** | Actividad 2 y 3 (Estructuras lineales estáticas y dinámicas) |
 | **OSCAR MARAVI** | Actividad 4 (Estructuras LIFO y FIFO) y Actividad 5 (Recursividad) |
 | **[Integrante 4]** | Actividad 6 (Grafos y búsqueda) y Actividad 7 (Árbol / Decisión IA básica) |
 
