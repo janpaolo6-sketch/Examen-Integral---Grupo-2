@@ -139,7 +139,7 @@ Hay 16 combinaciones posibles de respuestas y solo 12 ejemplos, por lo que el á
 
 ## Video de exposición
 
-**Video público de YouTube:** [Link del video]
+**Video público de YouTube:** [(https://youtu.be/T3KGgXsYjgM)]
 
 Todos los integrantes deben participar en la exposición con sus cámaras prendidas y explicar el procedimiento, la solución desarrollada y las decisiones tomadas.
 
